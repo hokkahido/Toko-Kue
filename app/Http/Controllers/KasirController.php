@@ -32,4 +32,4 @@ class KasirController extends Controller
     {
         return view('kasir.checkout');
     }
-}
+}   
